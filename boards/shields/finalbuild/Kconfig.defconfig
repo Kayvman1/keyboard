@@ -1,0 +1,17 @@
+
+if SHIELD_finalbuild_LEFT
+
+config ZMK_KEYBOARD_NAME
+    default "final build"
+
+config ZMK_SPLIT_ROLE_CENTRAL
+    default y
+
+endif # SHIELD_finalbuild_LEFT
+
+if SHIELD_finalbuild_LEFT || SHIELD_finalbuild_RIGHT
+
+config ZMK_SPLIT
+    default y
+
+endif # SHIELD_finalbuild_LEFT || SHIELD_finalbuild_RIGHT

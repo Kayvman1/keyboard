@@ -1,0 +1,13 @@
+file_format: "1"
+id: finalbuild
+name: final build
+type: shield
+url: https://github.com/rianadon/Cosmos-Keyboards
+features:
+  - keys
+  - underglow
+  - encoder
+  - studio
+siblings:
+  - finalbuild_left
+  - finalbuild_right
